@@ -1,0 +1,139 @@
+@import 'tailwindcss';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Selectable surfaces */
+input,
+textarea,
+[contenteditable='true'],
+.allow-select,
+pre {
+  user-select: text;
+}
+
+/* --- Tiptap prose styling --------------------------------------------------
+   Keep this minimal and dark-theme tuned; we're not using @tailwindcss/typography
+   to avoid another dep.
+---------------------------------------------------------------------------- */
+.notes-prose {
+  color: rgb(226 232 240); /* slate-200 */
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.notes-prose h1,
+.notes-prose h2,
+.notes-prose h3 {
+  color: rgb(253 230 138); /* amber-200 */
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 1em 0 0.35em;
+}
+.notes-prose h1 {
+  font-size: 1.6rem;
+}
+.notes-prose h2 {
+  font-size: 1.3rem;
+}
+.notes-prose h3 {
+  font-size: 1.1rem;
+}
+.notes-prose p {
+  margin: 0.55em 0;
+}
+.notes-prose ul,
+.notes-prose ol {
+  padding-left: 1.4em;
+  margin: 0.5em 0;
+}
+.notes-prose ul {
+  list-style: disc;
+}
+.notes-prose ol {
+  list-style: decimal;
+}
+.notes-prose li {
+  margin: 0.2em 0;
+}
+.notes-prose blockquote {
+  border-left: 3px solid rgb(120 113 108); /* stone-500 */
+  padding-left: 0.9em;
+  color: rgb(203 213 225); /* slate-300 */
+  font-style: italic;
+  margin: 0.7em 0;
+}
+.notes-prose code {
+  background: rgb(15 23 42); /* slate-950 */
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 0.85em;
+  color: rgb(252 211 77); /* amber-300 */
+}
+.notes-prose pre {
+  background: rgb(15 23 42);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 0.7em 0;
+}
+.notes-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+.notes-prose hr {
+  border: 0;
+  border-top: 1px solid rgb(51 65 85); /* slate-700 */
+  margin: 1.2em 0;
+}
+.notes-prose a {
+  color: rgb(252 211 77);
+  text-decoration: underline;
+}
+.notes-prose strong {
+  color: rgb(248 250 252); /* slate-50 */
+}
+.notes-prose em {
+  color: rgb(226 232 240);
+}
+
+/* Thin scrollbars, dark */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(15 23 42);
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(51 65 85);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(71 85 105);
+}
+
+/* Utility: clamp text to N lines */
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
