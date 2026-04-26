@@ -1,0 +1,26 @@
+# Normalize line endings across Windows/macOS/Linux clones.
+# Repo stores LF; checkout converts to native eol per platform settings.
+
+* text=auto eol=lf
+
+# Windows-only script types must keep CRLF on disk to be runnable.
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+
+# Treat binaries as binary so git never tries to diff or normalize them.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.icns binary
+*.mp3  binary
+*.wav  binary
+*.ogg  binary
+*.flac binary
+*.pdf  binary
+*.zip  binary
+*.dmg  binary
+*.exe  binary
